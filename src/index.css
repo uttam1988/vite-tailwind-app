@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary — white / blue / black */
+  --color-primary-light: #ffffff;
+  --color-primary: #003da5;
+  --color-primary-dark: #1a1a1a;
+
+  /* Secondary — blue tints for hover, borders, subtle backgrounds */
+  --color-secondary-light: #e8f0fe;
+  --color-secondary: #4a7fd4;
+  --color-secondary-dark: #002b75;
+
+  /* Tertiary — grays and accents for UI chrome */
+  --color-tertiary-50: #f8f9fa;
+  --color-tertiary-100: #f0f2f5;
+  --color-tertiary-200: #d9dde3;
+  --color-tertiary-300: #b0b7c3;
+  --color-tertiary-400: #6b7280;
+  --color-tertiary-500: #4b5563;
+  --color-tertiary-600: #374151;
+}
+
+body {
+  font-family:
+    "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
